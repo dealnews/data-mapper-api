@@ -95,7 +95,7 @@ class SearchQuery {
     }
 
     /**
-     * Builds a where class
+     * Builds a where clause
      *
      * @param      array   $query  The query DSL in PHP array format
      *
@@ -178,7 +178,7 @@ class SearchQuery {
             }
 
             if ($new_value === null) {
-                throw new \InvalidArgumentException('Invalid filter for $field', 12);
+                throw new \InvalidArgumentException("Invalid filter for $field", 12);
             }
 
             $where_clauses[] = "`$field` $operator $new_value";
@@ -210,7 +210,7 @@ class SearchQuery {
 
             foreach ($query['sort'] as $field => $direction) {
                 if (!in_array($direction, ['asc', 'desc'])) {
-                    throw new \InvalidArgumentException('Invalid value for sort direction argument `$field`.', 10);
+                    throw new \InvalidArgumentException("Invalid value for sort direction argument `$field`.", 10);
                 }
 
                 $field_list[] = "`$field` $direction";

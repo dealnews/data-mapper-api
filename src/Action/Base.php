@@ -44,7 +44,7 @@ abstract class Base {
                 // assume everything is good
                 // if there was no exception and
                 // the loadData function did not set
-                // and http status
+                // an http status
                 $data['http_status'] = 200;
             }
         } catch (\LogicException $e) {
@@ -69,7 +69,7 @@ abstract class Base {
     public function respond(array $data) {
         if (!empty($data['http_status'])) {
             if ($data['http_status'] >= 400) {
-                $error = $data['error'] ?? 'Unknown Error Occured';
+                $error = $data['error'] ?? 'Unknown Error Occurred';
                 throw new \RuntimeException($error, $data['http_status']);
             }
 

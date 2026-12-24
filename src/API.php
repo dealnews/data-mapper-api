@@ -35,7 +35,7 @@ class API {
     ];
 
     /**
-     * PageMill Router config to the endpoint to retrieve a multiple objects by name
+     * PageMill Router config to the endpoint to retrieve multiple objects by name
      *
      * @var array
      */

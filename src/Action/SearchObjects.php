@@ -16,7 +16,7 @@ use \DealNews\DB\Factory;
 class SearchObjects extends Base {
 
     /**
-     * Type of object to delete
+     * Type of object to search
      *
      * @var string
      */

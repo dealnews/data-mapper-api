@@ -12,14 +12,14 @@ namespace DealNews\DataMapperAPI\Action;
 class UpdateObject extends Base {
 
     /**
-     * Type of object to delete
+     * Type of object to update
      *
      * @var string
      */
     protected string $object_name;
 
     /**
-     * Id of object to delete
+     * Id of object to update
      *
      * @var int
      */

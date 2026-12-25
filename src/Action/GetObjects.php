@@ -14,7 +14,7 @@ use \DealNews\DataMapper\Repository;
 class GetObjects extends Base {
 
     /**
-     * Type of object to delete
+     * Type of object to get
      *
      * @var string
      */
